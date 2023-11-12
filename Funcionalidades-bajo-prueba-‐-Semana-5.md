@@ -12,7 +12,7 @@ Para la funcionalidad Iniciar sesión en el aplicativo Ghost, se contará con lo
 - El usuario inicia sesión sin credenciales
 - El usuario inicia sesión con credenciales validas
 
-1. **Crear un nuevo Miembro**
+2. **Crear un nuevo Miembro**
 
 Para la funcionalidad Crear nuevo Miembro se contará con los siguientes escenarios de pruebas:
 
@@ -22,7 +22,7 @@ Para la funcionalidad Crear nuevo Miembro se contará con los siguientes escenar
 - Crear miembro del sitio con un email inválido
 - Cancelar la creación de un miembro
 
-1. **Crear un nuevo Post**
+3. **Crear un nuevo Post**
 
 Para la funcionalidad Crear un nuevo Post se contará con los siguientes escenarios de pruebas:
 
@@ -33,7 +33,7 @@ Para la funcionalidad Crear un nuevo Post se contará con los siguientes escenar
 - El usuario despliega la configuracion de un post
 - El usuario ve el preview de un post antes de publicarlo
 
-1. **Crear una nueva Página**
+4. **Crear una nueva Página**
 
 Para la funcionalidad Crear una nueva Página se contará con los siguientes escenarios de pruebas:
 
@@ -43,7 +43,7 @@ Para la funcionalidad Crear una nueva Página se contará con los siguientes esc
 - El usuario despliega la configuración de una página
 - El usuario ve el preview de una pagina antes de publicarla
 
-1. **Administración del personal del Sitio**
+5. **Administración del personal del Sitio**
 
 Para la funcionalidad administración del personal del Sitio se contará con los siguientes escenarios de pruebas:
 
@@ -52,3 +52,6 @@ Para la funcionalidad administración del personal del Sitio se contará con los
 - Invitar staff al sitio con el Role Editor
 - Invitar staff al sitio con el Role Administrator
 - Invitar staff al sitio con el Role Author
+
+
+Esta batería de funcionalidades se implementará tanto con Cypress como con Kraken
