@@ -128,4 +128,4 @@ En este escenario, el usuario inicia sesión en Ghost, accede a la configuració
 
 ## Nota:
 
-Se utilizaron las siguientes herramientas: **Cypress** para pruebas E2E y capturas de pantalla; **ResembleJS** para la comparación de imágenes y el reporte html
+Se utilizaron las siguientes herramientas: **Cypress** para pruebas E2E y capturas de pantalla; **ResembleJS** para la comparación de imágenes y el reporte html.
