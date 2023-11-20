@@ -1,4 +1,4 @@
-# Análisis del Uso de Cypress y ResembleJS en Pruebas E2E y VRT sobre CMS Ghost
+## Análisis del Uso de Cypress y ResembleJS en Pruebas E2E y VRT sobre CMS Ghost
 
 Cypress y ResembleJS son herramientas poderosas en el ámbito de las pruebas E2E (End-to-End) y VRT (Visual Regression Testing), respectivamente. Si bien existen otras herramientas como Kraken, para la cual se disponía de una suite de pruebas que tomaba screenshots de las funcionalidades seleccionadas (ver semana 5), se optó por Cypress por su facilidad de uso y su interfaz gráfica amigable, así como por ResembleJS sobre BackstopJS porque, según una investigación preliminar, resultaba más fácil de integrar con Cypress, e igualmente, permitía crear nuestro código para presentar los reportes HTML. En este análisis, examinaremos cómo se utilizaron estas herramientas en el contexto de pruebas sobre dos versiones diferentes del CMS Ghost, centrándonos en características como la ejecución de pruebas, la estructura del código, la generación de informes, para finalmente, dar nuestras conclusiones derivadas de esta práctica.
 
@@ -20,7 +20,7 @@ El análisis visual se realiza a nivel de cada paso y escenario. Esto proporcion
 ### Funcionalidades Bajo Prueba y escenarios seleccionados
 Las funcionalidades bajo prueba son críticas para cualquier sistema, y las seleccionadas para este análisis incluyen iniciar sesión y crear miembros, dos funcionalidades que nos permiten captar diferencias de manera suficiente. Además, los escenarios cubren una amplia gama de casos de uso, desde credenciales incorrectas hasta la creación de miembros con datos válidos e inválidos. Este enfoque integral garantiza la robustez y la fiabilidad de las pruebas.
 
-# Pros y Contras del Uso de Cypress y ResembleJS
+## Pros y Contras del Uso de Cypress y ResembleJS
 
 A continuación, y basados tanto en las consideraciones anteriores como en nuestra experiencia de esta semana con el uso de las herramientas, daremos un análisis de los pros y contras de Cypress y ResembleJS para ejecutar las pruebas E2E y de regresión visual (VRT) correspondientes a esta semana: 
 
