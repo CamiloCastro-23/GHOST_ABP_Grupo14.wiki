@@ -45,7 +45,7 @@ A continuación, y basados tanto en las consideraciones anteriores como en nuest
 **Sensibilidad a cambios menores**: ResembleJS puede ser demasiado sensible a cambios mínimos, generando falsos positivos en algunas situaciones.
 Dependencia de Imágenes de Referencia: La calidad de las imágenes de referencia puede afectar la precisión de las comparaciones.
 
-## Conclusiones y recomendaciones finales
+## Conclusiones y consideraciones finales
 
 El uso combinado de Cypress y ResembleJS para pruebas E2E y VRT en las dos versiones del CMS Ghost nos proporcionó una metodología sólida y efectiva. Cypress ofrece una ejecución rápida y una interfaz amigable, mientras que ResembleJS permite una comparación visual detallada y, a nuestro modo de ver, muy versátil por permitir crear el script para generar el reporte HTML. Sin embargo, es crucial comprender las limitaciones de cada herramienta y ajustar las configuraciones según las necesidades del proyecto. Concretamente, para este sprint de la semana 6, escogimos Cypress sobre Kraken a pesar de que debimos implementar la captura de screenshots en Cypress y en Kraken ya se cuenta con captura de pantalla, pero teniendo en cuenta que se pudo integrar fácilmente con ResembleJS, nos pareció una buena decisión.
 
