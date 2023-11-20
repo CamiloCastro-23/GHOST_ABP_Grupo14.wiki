@@ -1,6 +1,6 @@
 ## Funcionalidades bajo prueba
 
-A continuación, se listan las funcionalidades seleccionadas para el ciclo de pruebas de regresión visual (VRT) de la semana 6, así como los escenarios de prueba de cada funcionalidad
+A continuación, se listan las funcionalidades seleccionadas para el ciclo de pruebas de regresión visual (VRT) de la semana 6, así como los escenarios de prueba de cada funcionalidad:
 
 ### 1. **Iniciar sesión en el aplicativo Ghost**
 
@@ -53,4 +53,4 @@ En este escenario, un usuario que ha iniciado sesión en Ghost se dirige a la se
 
 ## Nota:
 
-Se utilizaron las siguientes herramientas: **Cypress** para pruebas E2E y capturas de pantalla; **ResembleJS** para la comparación de imágenes y el reporte html.
+Se utilizaron las siguientes herramientas: **Cypress** para pruebas E2E y capturas de pantalla; **ResembleJS** para la comparación de imágenes y el reporte html. Como las 20 funcionalidades ejecutadas con Kraken en la semana 5 ya incluían una captura de pantalla, no se modificó el script. Sin embargo, para las pruebas con Cypress, se agrega una captura de pantalla luego de la ejecución de cada step, así como una VRT con ResembleJS.
